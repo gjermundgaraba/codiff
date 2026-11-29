@@ -18,7 +18,7 @@
     "@nkzw/codiff-service": "workspace:*",
     "@phosphor-icons/react": "^2.1.10",
     "@void/react": "0.10.13",
-    "better-auth": "^1.7.5",
+    "better-auth": "^1.7.7",
     "cf-fate": "^1.5.1",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
